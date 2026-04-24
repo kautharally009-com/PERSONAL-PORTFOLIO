@@ -1,0 +1,42 @@
+body{
+    margin: 0px;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+
+.header{
+    text-align: center;
+    color: black;
+    background-color: palevioletred;
+    padding: 20px;
+}
+.about{
+    background-color: aquamarine;
+    padding: 20px;
+    margin: 10px;
+}
+
+.skills{
+    color: black;
+    background-color: palegreen;
+    padding: 20px;
+    text-align: center;
+}
+.skills-box{
+    background-color: palegreen;
+    padding: 20px;
+    margin: 10px;
+    display: inline-block;
+}
+
+.projects{
+    background-color: plum;
+    padding: 20px;
+    text-align: center;
+}
+
+#contact{
+    background-color: paleturquoise;
+    padding: 20px;
+    text-align: center;
+    margin: 10px;
+}
